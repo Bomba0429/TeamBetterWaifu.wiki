@@ -1,6 +1,5 @@
-# Welcome to the BetterWaifu wiki! / ¡Bienvenido a la wiki de Better Waifu!
+# Welcome to the BetterWaifu wiki! / ¡Bienvenido a la wiki de Better Waifu! 
 
+Seleccione su Idioma  
 
-## Seleccione su Idioma  
-
-### Español | English (coming soon)
+Español | English (coming soon)
